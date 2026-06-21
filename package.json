@@ -1,0 +1,21 @@
+{
+  "name": "dsl-compiler",
+  "version": "1.0.0",
+  "description": "A DSL compiler that converts .dsl files to executable JavaScript and generates API documentation",
+  "main": "src/index.js",
+  "bin": {
+    "dslc": "bin/dslc.js"
+  },
+  "scripts": {
+    "test": "node test/run-tests.js",
+    "example": "node bin/dslc.js compile examples/user-api.dsl -o dist",
+    "lint": "node node_modules/eslint/bin/eslint.js src/**/*.js"
+  },
+  "keywords": ["dsl", "compiler", "api", "code-generation", "documentation"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "commander": "^11.1.0",
+    "chalk": "^4.1.2"
+  }
+}
